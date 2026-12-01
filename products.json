@@ -1,0 +1,705 @@
+[
+  {
+    "id": "FV-001",
+    "name": "Belén de Luz",
+    "cat": "Fe y Tradición",
+    "images": [
+      "img/new1.jpg"
+    ],
+    "options": [
+      {
+        "label": "Pieza",
+        "price": 1200
+      }
+    ],
+    "desc": "Centro de mesa con nacimiento, follaje festivo y dos velas torneadas."
+  },
+  {
+    "id": "FV-002",
+    "name": "Bendiciones de Abundancia",
+    "cat": "Deseos y Abundancia",
+    "images": [
+      "img/new2.jpg"
+    ],
+    "options": [
+      {
+        "label": "Grande",
+        "price": 115
+      },
+      {
+        "label": "Grande con plato",
+        "price": 140
+      },
+      {
+        "label": "Pequeño",
+        "price": 70
+      },
+      {
+        "label": "Pequeño con plato",
+        "price": 110
+      }
+    ],
+    "desc": "Borreguitos de cera para recibir el año con buenos deseos."
+  },
+  {
+    "id": "FV-003",
+    "name": "Majestuosidad Dorada",
+    "cat": "Signature Ferval",
+    "images": [
+      "img/new3.jpg"
+    ],
+    "options": [
+      {
+        "label": "Pieza",
+        "price": 2350
+      }
+    ],
+    "desc": "Arreglo protagonista con reno dorado, flores de cera y follaje navideño."
+  },
+  {
+    "id": "FV-004",
+    "name": "Encanto Navideño",
+    "cat": "Signature Ferval",
+    "images": [
+      "img/arr1.jpg"
+    ],
+    "options": [
+      {
+        "label": "Pieza",
+        "price": 400
+      }
+    ],
+    "desc": "Arreglo floral en recipiente decorado."
+  },
+  {
+    "id": "FV-005",
+    "name": "Bosque Encantado",
+    "cat": "Signature Ferval",
+    "images": [
+      "img/arr2.jpg"
+    ],
+    "options": [
+      {
+        "label": "Pieza",
+        "price": 790
+      }
+    ],
+    "desc": "Arreglo navideño con ardilla y detalles dorados."
+  },
+  {
+    "id": "FV-006",
+    "name": "Esencia de Navidad",
+    "cat": "Clásicos de Navidad",
+    "images": [
+      "img/new5.jpg"
+    ],
+    "options": [
+      {
+        "label": "Una tableta",
+        "price": 110
+      },
+      {
+        "label": "Set de 3",
+        "price": 250
+      }
+    ],
+    "desc": "Tabletas decorativas de cera con motivos botánicos y listón."
+  },
+  {
+    "id": "FV-007",
+    "name": "Villa de Ensueño",
+    "cat": "Bosques de Invierno",
+    "images": [
+      "img/new6.jpg"
+    ],
+    "options": [
+      {
+        "label": "Pieza",
+        "price": 750
+      }
+    ],
+    "desc": "Casitas y pinos de cera en una escena invernal."
+  },
+  {
+    "id": "FV-008",
+    "name": "Santa bajo Cristal",
+    "cat": "Clásicos de Navidad",
+    "images": [
+      "img/santa1.jpg"
+    ],
+    "options": [
+      {
+        "label": "Pieza",
+        "price": 420
+      }
+    ],
+    "desc": "Santa sentado con cúpula de cristal."
+  },
+  {
+    "id": "FV-009",
+    "name": "Santa Clásico",
+    "cat": "Clásicos de Navidad",
+    "images": [
+      "img/santa2.jpg"
+    ],
+    "options": [
+      {
+        "label": "Pieza",
+        "price": 210
+      }
+    ],
+    "desc": "Figura de Santa de pie."
+  },
+  {
+    "id": "FV-010",
+    "name": "Cascanueces Reales",
+    "cat": "Clásicos de Navidad",
+    "images": [
+      "img/new9.jpg"
+    ],
+    "options": [
+      {
+        "label": "Una pieza",
+        "price": 180
+      },
+      {
+        "label": "Set de 3",
+        "price": 450
+      }
+    ],
+    "desc": "Marfil, verde y rojo con detalles dorados."
+  },
+  {
+    "id": "FV-011",
+    "name": "Holly Jolly",
+    "cat": "Dulce Navidad",
+    "images": [
+      "img/new10.jpg"
+    ],
+    "options": [
+      {
+        "label": "Pieza",
+        "price": 450
+      }
+    ],
+    "desc": "Vela en taza inspirada en chocolate y dulces navideños. No comestible."
+  },
+  {
+    "id": "FV-012",
+    "name": "Preventor Christmas Edition",
+    "cat": "Navidad Personalizada",
+    "images": [
+      "img/real1.jpg"
+    ],
+    "options": [
+      {
+        "label": "Pieza",
+        "price": 400
+      }
+    ],
+    "desc": "Decoración petrolera con placa personalizada."
+  },
+  {
+    "id": "FV-013",
+    "name": "Árbol Petrolero Navideño 3D",
+    "cat": "Navidad Personalizada",
+    "images": [
+      "img/real3.jpg"
+    ],
+    "options": [
+      {
+        "label": "Sin luces",
+        "price": 250
+      },
+      {
+        "label": "Con iluminación LED",
+        "price": 300
+      },
+      {
+        "label": "LED y NFC musical",
+        "price": 350
+      },
+      {
+        "label": "Paquete LED + NFC + duende",
+        "price": 450
+      }
+    ],
+    "desc": "29 cm de altura. Personalización de placa incluida."
+  },
+  {
+    "id": "FV-014",
+    "name": "Duendes con tu Esencia",
+    "cat": "Navidad Personalizada",
+    "images": [
+      "img/real2.jpg",
+      "img/real8.jpg"
+    ],
+    "options": [
+      {
+        "label": "Masculino",
+        "price": 130
+      },
+      {
+        "label": "Femenino",
+        "price": 130
+      }
+    ],
+    "desc": "11 cm de altura. Personalizado con tu fotografía."
+  },
+  {
+    "id": "FV-015",
+    "name": "Bota Petrolera Personalizada",
+    "cat": "Navidad Personalizada",
+    "images": [
+      "img/real4.jpg"
+    ],
+    "options": [
+      {
+        "label": "Sin dulces",
+        "price": 260
+      },
+      {
+        "label": "Con dulces",
+        "price": 280
+      }
+    ],
+    "desc": "Detalle navideño con nombre y motivos petroleros."
+  },
+  {
+    "id": "FV-016",
+    "name": "Resplandor Dorado",
+    "cat": "Mesas que Iluminan",
+    "images": [
+      "img/real5.jpg"
+    ],
+    "options": [
+      {
+        "label": "Par",
+        "price": 320
+      }
+    ],
+    "desc": "Dos velas torneadas doradas con candelabros de cristal."
+  },
+  {
+    "id": "FV-017",
+    "name": "Tres Deseos",
+    "cat": "Deseos y Abundancia",
+    "images": [
+      "img/real6.jpg"
+    ],
+    "options": [
+      {
+        "label": "Set de 3",
+        "price": 210
+      }
+    ],
+    "desc": "Amor, Paz y Salud."
+  },
+  {
+    "id": "FV-018",
+    "name": "Nuevos Comienzos",
+    "cat": "Deseos y Abundancia",
+    "images": [
+      "img/real7.jpg"
+    ],
+    "options": [
+      {
+        "label": "Par",
+        "price": 180
+      }
+    ],
+    "desc": "Gracias 2026 y Bienvenido 2027."
+  },
+  {
+    "id": "FV-019",
+    "name": "Rodolfo Navideño",
+    "cat": "Clásicos de Navidad",
+    "images": [
+      "img/old18.jpg"
+    ],
+    "options": [
+      {
+        "label": "Pieza",
+        "price": 190
+      }
+    ],
+    "desc": "Creación artesanal de la colección navideña."
+  },
+  {
+    "id": "FV-020",
+    "name": "Guante Navideño",
+    "cat": "Clásicos de Navidad",
+    "images": [
+      "img/old19.jpg"
+    ],
+    "options": [
+      {
+        "label": "Pieza",
+        "price": 90
+      }
+    ],
+    "desc": "Creación artesanal de la colección navideña."
+  },
+  {
+    "id": "FV-021",
+    "name": "Dulce Deshielo",
+    "cat": "Clásicos de Navidad",
+    "images": [
+      "img/old20.jpg"
+    ],
+    "options": [
+      {
+        "label": "Pieza",
+        "price": 55
+      }
+    ],
+    "desc": "Creación artesanal de la colección navideña."
+  },
+  {
+    "id": "FV-022",
+    "name": "Frosty de Invierno",
+    "cat": "Clásicos de Navidad",
+    "images": [
+      "img/old21.jpg"
+    ],
+    "options": [
+      {
+        "label": "Pieza",
+        "price": 130
+      }
+    ],
+    "desc": "Creación artesanal de la colección navideña."
+  },
+  {
+    "id": "FV-023",
+    "name": "Hogar Navideño",
+    "cat": "Bosques de Invierno",
+    "images": [
+      "img/old22.jpg"
+    ],
+    "options": [
+      {
+        "label": "Pieza",
+        "price": 170
+      }
+    ],
+    "desc": "Creación artesanal de la colección navideña."
+  },
+  {
+    "id": "FV-024",
+    "name": "Casita Invernal",
+    "cat": "Bosques de Invierno",
+    "images": [
+      "img/old23.jpg"
+    ],
+    "options": [
+      {
+        "label": "Pieza",
+        "price": 135
+      }
+    ],
+    "desc": "Creación artesanal de la colección navideña."
+  },
+  {
+    "id": "FV-025",
+    "name": "Casita de Santa",
+    "cat": "Bosques de Invierno",
+    "images": [
+      "img/old24.jpg"
+    ],
+    "options": [
+      {
+        "label": "Pieza",
+        "price": 155
+      }
+    ],
+    "desc": "Creación artesanal de la colección navideña."
+  },
+  {
+    "id": "FV-026",
+    "name": "Árbol del Bosque",
+    "cat": "Bosques de Invierno",
+    "images": [
+      "img/old25.jpg"
+    ],
+    "options": [
+      {
+        "label": "Pieza",
+        "price": 125
+      }
+    ],
+    "desc": "Creación artesanal de la colección navideña."
+  },
+  {
+    "id": "FV-027",
+    "name": "Rumbo a la Navidad",
+    "cat": "Bosques de Invierno",
+    "images": [
+      "img/old26.jpg"
+    ],
+    "options": [
+      {
+        "label": "Pieza",
+        "price": 165
+      }
+    ],
+    "desc": "Creación artesanal de la colección navideña."
+  },
+  {
+    "id": "FV-028",
+    "name": "Árbol del Invierno",
+    "cat": "Bosques de Invierno",
+    "images": [
+      "img/old27.jpg"
+    ],
+    "options": [
+      {
+        "label": "Pieza",
+        "price": 170
+      }
+    ],
+    "desc": "Creación artesanal de la colección navideña."
+  },
+  {
+    "id": "FV-029",
+    "name": "Reino Invernal",
+    "cat": "Bosques de Invierno",
+    "images": [
+      "img/old28.jpg"
+    ],
+    "options": [
+      {
+        "label": "Pieza",
+        "price": 285
+      }
+    ],
+    "desc": "Creación artesanal de la colección navideña."
+  },
+  {
+    "id": "FV-030",
+    "name": "Dulce Navidad",
+    "cat": "Clásicos de Navidad",
+    "images": [
+      "img/old29.jpg"
+    ],
+    "options": [
+      {
+        "label": "Pieza",
+        "price": 305
+      }
+    ],
+    "desc": "Creación artesanal de la colección navideña."
+  },
+  {
+    "id": "FV-031",
+    "name": "Luz de Renacimiento",
+    "cat": "Mesas que Iluminan",
+    "images": [
+      "img/old30.jpg"
+    ],
+    "options": [
+      {
+        "label": "Pieza",
+        "price": 225
+      }
+    ],
+    "desc": "Creación artesanal de la colección navideña."
+  },
+  {
+    "id": "FV-032",
+    "name": "Brillo de Santa",
+    "cat": "Mesas que Iluminan",
+    "images": [
+      "img/old31.jpg"
+    ],
+    "options": [
+      {
+        "label": "Pieza",
+        "price": 275
+      }
+    ],
+    "desc": "Creación artesanal de la colección navideña."
+  },
+  {
+    "id": "FV-033",
+    "name": "Sonata Navideña",
+    "cat": "Mesas que Iluminan",
+    "images": [
+      "img/old32.jpg"
+    ],
+    "options": [
+      {
+        "label": "Pieza",
+        "price": 380
+      }
+    ],
+    "desc": "Creación artesanal de la colección navideña."
+  },
+  {
+    "id": "FV-034",
+    "name": "Eterna Nochebuena",
+    "cat": "Signature Ferval",
+    "images": [
+      "img/old33.jpg"
+    ],
+    "options": [
+      {
+        "label": "Pieza",
+        "price": 355
+      }
+    ],
+    "desc": "Creación artesanal de la colección navideña."
+  },
+  {
+    "id": "FV-035",
+    "name": "Destellos de Navidad",
+    "cat": "Mesas que Iluminan",
+    "images": [
+      "img/old34.jpg"
+    ],
+    "options": [
+      {
+        "label": "Pieza",
+        "price": 455
+      }
+    ],
+    "desc": "Creación artesanal de la colección navideña."
+  },
+  {
+    "id": "FV-036",
+    "name": "Oro de Navidad",
+    "cat": "Mesas que Iluminan",
+    "images": [
+      "img/old35.jpg"
+    ],
+    "options": [
+      {
+        "label": "Pieza",
+        "price": 875
+      }
+    ],
+    "desc": "Creación artesanal de la colección navideña."
+  },
+  {
+    "id": "FV-037",
+    "name": "Tesoro Navideño",
+    "cat": "Clásicos de Navidad",
+    "images": [
+      "img/old36.jpg"
+    ],
+    "options": [
+      {
+        "label": "Pieza",
+        "price": 255
+      }
+    ],
+    "desc": "Creación artesanal de la colección navideña."
+  },
+  {
+    "id": "FV-038",
+    "name": "Brillos de Navidad",
+    "cat": "Mesas que Iluminan",
+    "images": [
+      "img/old37.jpg"
+    ],
+    "options": [
+      {
+        "label": "Pieza",
+        "price": 505
+      }
+    ],
+    "desc": "Creación artesanal de la colección navideña."
+  },
+  {
+    "id": "FV-039",
+    "name": "Sagrada Luz",
+    "cat": "Fe y Tradición",
+    "images": [
+      "img/old38.jpg"
+    ],
+    "options": [
+      {
+        "label": "Pieza",
+        "price": 115
+      }
+    ],
+    "desc": "Creación artesanal de la colección navideña."
+  },
+  {
+    "id": "FV-040",
+    "name": "Luz de Belén",
+    "cat": "Fe y Tradición",
+    "images": [
+      "img/old39.jpg"
+    ],
+    "options": [
+      {
+        "label": "Pieza",
+        "price": 130
+      }
+    ],
+    "desc": "Creación artesanal de la colección navideña."
+  },
+  {
+    "id": "FV-041",
+    "name": "Luz Celestial",
+    "cat": "Fe y Tradición",
+    "images": [
+      "img/old40.jpg"
+    ],
+    "options": [
+      {
+        "label": "Pieza",
+        "price": 185
+      }
+    ],
+    "desc": "Creación artesanal de la colección navideña."
+  },
+  {
+    "id": "FV-042",
+    "name": "Milagro de Amor",
+    "cat": "Fe y Tradición",
+    "images": [
+      "img/old41.jpg"
+    ],
+    "options": [
+      {
+        "label": "Pieza",
+        "price": 195
+      }
+    ],
+    "desc": "Creación artesanal de la colección navideña."
+  },
+  {
+    "id": "FV-043",
+    "name": "Borreguito de la Suerte en caja",
+    "cat": "Deseos y Abundancia",
+    "images": [
+      "img/old42.jpg",
+      "img/variant2.jpg"
+    ],
+    "options": [
+      {
+        "label": "Pieza",
+        "price": 115
+      }
+    ],
+    "desc": "Creación artesanal de la colección navideña."
+  },
+  {
+    "id": "FV-044",
+    "name": "Borreguito de la Abundancia en base",
+    "cat": "Deseos y Abundancia",
+    "images": [
+      "img/old43.jpg",
+      "img/variant1.jpg"
+    ],
+    "options": [
+      {
+        "label": "Pieza",
+        "price": 305
+      }
+    ],
+    "desc": "Creación artesanal de la colección navideña."
+  }
+]
